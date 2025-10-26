@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UV-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products Page</title>
+  <link rel="stylesheet" href="css/all.css" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body class="font-sans bg-gray-50">
+  <!-- Header -->
+  <header class="bg-blue-600 text-white h-[70px] fixed top-0 w-full z-40 shadow-md">
+    <div class="container mx-auto h-full">
+      <div class="flex justify-between items-center h-full px-4">
+        <!-- Logo -->
+        <a href="index.html" class="inline-block">
+          <img src="images/logo3.png" alt="Logo" class="w-20 h-[70px] object-cover" />
+        </a>
+
+        <!-- Navigation -->
+        <nav class="flex items-center gap-6">
+          <!-- Guest Links -->
+          <ul id="guestLinks" class="flex gap-4">
+            <li><a href="login.html" class="hover:text-gray-200 transition">Sign In</a></li>
+            <li><a href="register.html" class="hover:text-gray-200 transition">Sign up</a></li>
+          </ul>
+
+          <!-- User Welcome Message -->
+          <h3 id="userWelcome" class="hidden text-lg font-medium"></h3>
+
+          <!-- User Info -->
+          <ul id="userNav" class="hidden flex items-center gap-6">
+            <!-- Shopping Cart -->
+            <li class="relative">
+              <a href="#" class="relative hover:opacity-80 transition">
+                <i class="fas fa-shopping-cart text-2xl"></i>
+                <span id="cartBadge"
+                  class="hidden absolute -top-2 -right-2 bg-white text-blue-600 w-5 h-5 rounded-full text-xs flex items-center justify-center font-bold"></span>
+              </a>
+            </li>
+
+            <!-- Logout -->
+            <li>
+              <button id="logoutBtn" class="hover:text-gray-200 transition">Log Out</button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cart Products Section -->
+  <section class="pt-24 pb-8">
+    <div class="container mx-auto px-4 mt-8">
+      <div id="cartProductsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Cart products insert here -->
+      </div>
+    </div>
+
+    <!-- Total Price Section -->
+    <div class="container mx-auto px-4 mt-8 mb-4 border-b-2 border-gray-300 pb-4">
+      <div class="flex justify-center items-center gap-4 text-xl">
+        <h5 class="font-semibold">Total</h5>
+        <div id="totalPrice" class="font-bold text-blue-600"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Favorites Section -->
+  <div class="bg-blue-600 min-h-screen py-12">
+    <div class="mb-8">
+      <h2 class="text-4xl font-bold text-center text-white mb-2">Favorites</h2>
+      <div class="w-24 h-0.5 bg-white mx-auto transition-transform duration-500 hover:scale-150"></div>
+    </div>
+
+    <section class="container mx-auto px-4 mt-8">
+      <div id="favoritesCarousel" class="relative">
+        <div id="carouselInner" class="overflow-hidden">
+          <!-- Favorites carousel items insert here -->
+        </div>
+
+        <!-- Carousel Controls -->
+        <button id="carouselPrev"
+          class="absolute left-0 top-1/2 -translate-y-1/2 bg-black bg-opacity-50 text-white p-3 rounded-r hover:bg-opacity-75 transition">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <button id="carouselNext"
+          class="absolute right-0 top-1/2 -translate-y-1/2 bg-black bg-opacity-50 text-white p-3 rounded-l hover:bg-opacity-75 transition">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+    </section>
+  </div>
+
+  <script src="./js/cartProudcts.js"></script>
+  <script src="./js/user.js"></script>
+</body>
+
+</html>
